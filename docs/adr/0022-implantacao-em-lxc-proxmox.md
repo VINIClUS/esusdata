@@ -85,5 +85,26 @@ não guarda credencial nenhuma dessa infraestrutura.
   controles do ADR 0008 (Argon2id, throttling progressivo, reautenticação) passam a ser a única
   barreira, e o `Secure` do cookie depende do `forward-headers-strategy` acima.
 - **Onde mudar:** host, porta, proxy confiável e destinos da fonte ficam no inventário, não neste
-  repositório. Para mudar o contrato de implantação, altere o `infra-ansible` e o
-  `infra-ansible-inventory`.
+  repositório. Para mudar o contrato de implantação, altere o `esusdata-infra` (veja a atualização
+  abaixo).
+
+## Atualização 2026-12: o deploy passa ao `esusdata-infra`
+
+A role `esusdata_service`, o wrapper `esusdata-deploy`, o workflow `Deploy esusdata` e o inventário
+de produção (`esusdata-lxc`, contrato do serviço e segredos) saíram do `infra-ansible` e do
+`infra-ansible-inventory`. Agora vivem no repositório **privado** `esusdata-infra`. O que muda:
+
+- O workflow roda num runner próprio do controller (`esusdata-prod`), registrado só nesse
+  repositório. O agendamento continua o mesmo, a cada 15 minutos, e o disparo manual com `tag`
+  também.
+- A chave `release@observatorio-aps` passa a ser fixada no `esusdata-infra`, na role
+  `esusdata_service`. Continua fora deste repositório, que é quem assina, e nunca é lida da
+  release.
+- O `pec.env` e o material TLS do PEC vêm do `vault.yml` do inventário do `esusdata-infra`. Esse
+  arquivo fica em texto puro, nunca é versionado, e no controller pertence a root com modo `0600`.
+
+Ficam no `infra-ansible`: a criação do CT 170 e a rota `pe.esusdata.com` do edge
+(`esusdata_edge_route`).
+
+O invariante desta decisão não muda: a entrega é *pull*, este repositório público não guarda
+credencial nenhuma da infraestrutura, e drafts e pré-releases nunca são implantados.
