@@ -1,7 +1,8 @@
 # ADR 0022 — Implantação contínua num LXC do Proxmox
 
 ## Status
-Accepted.
+Accepted. Atualizado em 2026-12: o deploy saiu do `infra-ansible` para o `esusdata-infra`
+(ver "Atualização 2026-12" no fim).
 
 ## Contexto
 
