@@ -1,0 +1,20 @@
+{
+  "schema_version": "1",
+  "reference_id": "sp-3541307-2025q1-ciii-team-r1",
+  "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+  "municipality_ibge": "3541307",
+  "quadrimestre": "2025Q1",
+  "captured_at": "2026-10-09T05:26:42Z",
+  "official_generated_at": "2026-10-08T17:44:00",
+  "official_status": "PRELIMINARY",
+  "source_description": "SIAPS / Avaliação do Quadrimestre",
+  "source_filename": "siaps-d778b447e8de.csv",
+  "raw_sha256": "d778b447e8def6db6ed4efbd00431a10759488f07ecb5f160ccb24bfeff6b4f6",
+  "normalized_sha256": "336388cc27597839523f4bf58e23234924672fe915d64d48345a55fc0ce41113",
+  "parser_version": "siaps-team-export@1",
+  "row_count": 14,
+  "indicator_codes": [ 0 ],
+  "team_types": [ "eAP", "eSF" ],
+  "contains_person_level_data": false,
+  "sibling_reference_ids": [ "sp-3541307-2025q1-c1-team-r1", "sp-3541307-2025q1-c2-team-r1", "sp-3541307-2025q1-c3-team-r1", "sp-3541307-2025q1-c4-team-r1", "sp-3541307-2025q1-c5-team-r1", "sp-3541307-2025q1-c6-team-r1", "sp-3541307-2025q1-c7-team-r1" ]
+}

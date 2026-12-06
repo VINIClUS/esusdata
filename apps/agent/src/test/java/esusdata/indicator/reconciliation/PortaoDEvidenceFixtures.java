@@ -208,7 +208,7 @@ public final class PortaoDEvidenceFixtures {
                 .jsonSha256();
     }
 
-    /** The policy of the repository plus one GATE declaration in the set of the pack. */
+    /** The policy of the repository with no declaration but one GATE declaration in the set of the pack. */
     private static void declare(
             Path root, PackDescriptor descriptor, String referenceId, String manifestSha, String dossierSha)
             throws IOException {
@@ -225,7 +225,9 @@ public final class PortaoDEvidenceFixtures {
         declaration.put("reference_manifest_sha256", manifestSha);
         declaration.put("compatibility_evidence_ref", ReferencePolicy.dossierPath(referenceId, descriptor.id()));
         declaration.put("compatibility_evidence_sha256", dossierSha);
+        // the declarations of the repository cite files the tree does not have: the tree's one is its own
         for (tools.jackson.databind.JsonNode set : policy.path("reference_sets")) {
+            ((ArrayNode) set.path("references")).removeAll();
             if (descriptor.ruleVersion().equals(set.path("rule_version").asString())) {
                 ((ArrayNode) set.path("references")).add(declaration);
             }

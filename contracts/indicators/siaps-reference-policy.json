@@ -6,56 +6,480 @@
       "rule_version": "c1-mais-acesso@0.5.0",
       "check": "siaps-distribuicao-por-classe@2",
       "selection_policy": "ALL_REQUIRED",
-      "references": []
+      "references": [
+        {
+          "reference_id": "sp-3541307-2025q1-c1-team-r1",
+          "quadrimestre": "2025Q1",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "e34b6bc4f66ad645cb4b677341bc6e687d2028b03972f5a024b74a19a8f212d9",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        },
+        {
+          "reference_id": "sp-3541307-2025q2-c1-team-r1",
+          "quadrimestre": "2025Q2",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "305e559c37c1fcaec49c2df32b76516fe73e89b94e27000b53d23d6b4c9cc409",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        },
+        {
+          "reference_id": "sp-3541307-2025q3-c1-team-r1",
+          "quadrimestre": "2025Q3",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "cfd3b38fd76e5d94a71af4572afbdd15f6141ce11533f50b0ef9ecb59a32916e",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        },
+        {
+          "reference_id": "sp-3541307-2026q1-c1-team-r1",
+          "quadrimestre": "2026Q1",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "d270a8b1eaf371a25187496f5cd4f35365e819d69a387c65fc0bcd077954558b",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        }
+      ]
     },
     {
       "pack": "c2-desenvolvimento-infantil",
       "rule_version": "c2-desenvolvimento-infantil@0.3.0",
       "check": "siaps-distribuicao-por-classe@2",
       "selection_policy": "ALL_REQUIRED",
-      "references": []
+      "references": [
+        {
+          "reference_id": "sp-3541307-2025q1-c2-team-r1",
+          "quadrimestre": "2025Q1",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "271a7dad0ca3f48f4277413fb920c1ace936074c468974f506bca3fae453864f",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        },
+        {
+          "reference_id": "sp-3541307-2025q2-c2-team-r1",
+          "quadrimestre": "2025Q2",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "36c30e6d0d0a2536af0711d65417b07a9dc52e5305d9deefe2b835814ed9f5fb",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        },
+        {
+          "reference_id": "sp-3541307-2025q3-c2-team-r1",
+          "quadrimestre": "2025Q3",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "d253c26f6bf96e1123837a728e2613e79d5cffdc8a09da0c563e376def9886cf",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        },
+        {
+          "reference_id": "sp-3541307-2026q1-c2-team-r1",
+          "quadrimestre": "2026Q1",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "998bbfc8dca21b6f8a877b1ab48052fb47cf0f29e32a31fda979605bbc82692e",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        }
+      ]
     },
     {
       "pack": "c3-gestacao-puerperio",
       "rule_version": "c3-gestacao-puerperio@0.3.0",
       "check": "siaps-distribuicao-por-classe@2",
       "selection_policy": "ALL_REQUIRED",
-      "references": []
+      "references": [
+        {
+          "reference_id": "sp-3541307-2025q1-c3-team-r1",
+          "quadrimestre": "2025Q1",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "096598ee7b4c3b94af5fda0f5a98cc1a9c2bf85f36bd5b6f82f2b07535aae10b",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        },
+        {
+          "reference_id": "sp-3541307-2025q2-c3-team-r1",
+          "quadrimestre": "2025Q2",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "d8cb43191b01343d8caf498f5fe270f0ad007d14877b3a347cf8b682309b4f12",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        },
+        {
+          "reference_id": "sp-3541307-2025q3-c3-team-r1",
+          "quadrimestre": "2025Q3",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "95677e58ad3782cb953cb6c157e52d3e3bca8c618c9c350084c9a224fcf2d6e5",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        },
+        {
+          "reference_id": "sp-3541307-2026q1-c3-team-r1",
+          "quadrimestre": "2026Q1",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "13cb71fa9243834386149ab1c83739bc6d6cb34e51ef3786fdae98b67fbff0fe",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        }
+      ]
     },
     {
       "pack": "c4-cuidado-diabetes",
       "rule_version": "c4-cuidado-diabetes@0.3.0",
       "check": "siaps-distribuicao-por-classe@2",
       "selection_policy": "ALL_REQUIRED",
-      "references": []
+      "references": [
+        {
+          "reference_id": "sp-3541307-2025q1-c4-team-r1",
+          "quadrimestre": "2025Q1",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "14a74c88800a3a2dc4bedc3c7801385a52bd2366c6d7cf76b3583a8f81f6d412",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        },
+        {
+          "reference_id": "sp-3541307-2025q2-c4-team-r1",
+          "quadrimestre": "2025Q2",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "5f299d129465aff13c3a11aee4b1d6f74f50b9646a60a71cb9233e77492ef7a2",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        },
+        {
+          "reference_id": "sp-3541307-2025q3-c4-team-r1",
+          "quadrimestre": "2025Q3",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "4dbb1568962c021e85743f667fea1c070ef578f9ce480866f37af0cffaf542c3",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        },
+        {
+          "reference_id": "sp-3541307-2026q1-c4-team-r1",
+          "quadrimestre": "2026Q1",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "2de3ae1804cc2847755515ee55adfd0993782709ede71b1c86b13b483151d5bb",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        }
+      ]
     },
     {
       "pack": "c5-cuidado-hipertensao",
       "rule_version": "c5-cuidado-hipertensao@0.3.0",
       "check": "siaps-distribuicao-por-classe@2",
       "selection_policy": "ALL_REQUIRED",
-      "references": []
+      "references": [
+        {
+          "reference_id": "sp-3541307-2025q1-c5-team-r1",
+          "quadrimestre": "2025Q1",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "e15356a2a9f34784b33a6b424acc27c70f2ff1d024bcdb8d100ab6e0b6f012fc",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        },
+        {
+          "reference_id": "sp-3541307-2025q2-c5-team-r1",
+          "quadrimestre": "2025Q2",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "6759a73ccea287621532dfcc261ff36a8b1a185fef80a412741b2da81633b8ce",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        },
+        {
+          "reference_id": "sp-3541307-2025q3-c5-team-r1",
+          "quadrimestre": "2025Q3",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "eea47631a4840409fcd5a38b2cba7cc5a54fd2063f26533eb56a22e032db69ed",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        },
+        {
+          "reference_id": "sp-3541307-2026q1-c5-team-r1",
+          "quadrimestre": "2026Q1",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "fb369e7d228fa520597b90c134965aef615923b8b2a7d374b3fa2512dc16cd4b",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        }
+      ]
     },
     {
       "pack": "c6-cuidado-pessoa-idosa",
       "rule_version": "c6-cuidado-pessoa-idosa@0.3.0",
       "check": "siaps-distribuicao-por-classe@2",
       "selection_policy": "ALL_REQUIRED",
-      "references": []
+      "references": [
+        {
+          "reference_id": "sp-3541307-2025q1-c6-team-r1",
+          "quadrimestre": "2025Q1",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "a16dbca37ea085300a0ff4d874097981294529593d0a697f54b9e1a50b6cb1f1",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        },
+        {
+          "reference_id": "sp-3541307-2025q2-c6-team-r1",
+          "quadrimestre": "2025Q2",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "98d36f5967babb6cef2ef0da7c80b7e889fcd2d5626a7e15b1bd3f5e5ea4297b",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        },
+        {
+          "reference_id": "sp-3541307-2025q3-c6-team-r1",
+          "quadrimestre": "2025Q3",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "5717d4d5a2d09d198b44bc31f89795949eca272f8d26360791e29a4462e66139",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        },
+        {
+          "reference_id": "sp-3541307-2026q1-c6-team-r1",
+          "quadrimestre": "2026Q1",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "a3ec205b1a35e619bff0318db3fa4fc570bc99cd448fc9af3bcc7c8cb320c8df",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        }
+      ]
     },
     {
       "pack": "c7-prevencao-cancer",
       "rule_version": "c7-prevencao-cancer@0.3.0",
       "check": "siaps-distribuicao-por-classe@2",
       "selection_policy": "ALL_REQUIRED",
-      "references": []
+      "references": [
+        {
+          "reference_id": "sp-3541307-2025q1-c7-team-r1",
+          "quadrimestre": "2025Q1",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "d9e3795a82f0b74db3d208f753d6e5af97cac931906d8709785af85e45de3423",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        },
+        {
+          "reference_id": "sp-3541307-2025q2-c7-team-r1",
+          "quadrimestre": "2025Q2",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "ffe8116e7618fe8cce0f309d6148e28425535bdae8661475fe3ced2d67e65a32",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        },
+        {
+          "reference_id": "sp-3541307-2025q3-c7-team-r1",
+          "quadrimestre": "2025Q3",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "01a34a0b80850f51cf182301af48623cf74e3a65feaf5a129db7b891d82e06ae",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        },
+        {
+          "reference_id": "sp-3541307-2026q1-c7-team-r1",
+          "quadrimestre": "2026Q1",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "8f4786f808bd20d3a58de5f7d1484ebb60339773ce18b45c1bf1887ad462504b",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        }
+      ]
     },
     {
       "pack": "componente-iii-nota-final",
       "rule_version": "componente-iii-nota-final@0.3.0",
       "check": "siaps-nota-final-por-classe@2",
       "selection_policy": "ALL_REQUIRED",
-      "references": []
+      "references": [
+        {
+          "reference_id": "sp-3541307-2025q1-ciii-team-r1",
+          "quadrimestre": "2025Q1",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "10edf6515173b0fba5954c85a8e71bb6731eea553989de007768f6621951722d",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        },
+        {
+          "reference_id": "sp-3541307-2025q2-ciii-team-r1",
+          "quadrimestre": "2025Q2",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "37c41f6d026506d0cc749ce0f9738aaf829a1d67376d05128b89ac48ae0f91e4",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        },
+        {
+          "reference_id": "sp-3541307-2025q3-ciii-team-r1",
+          "quadrimestre": "2025Q3",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "ebf8736e0d01e988cbccebbb0cd8126d16fb64b843c06fcacbfbd3ff40f61001",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        },
+        {
+          "reference_id": "sp-3541307-2026q1-ciii-team-r1",
+          "quadrimestre": "2026Q1",
+          "municipality_ibge": "3541307",
+          "source_kind": "OFFICIAL_TEAM_EXPORT_CSV",
+          "purpose": "DIAGNOSTIC",
+          "required": false,
+          "status": "ACTIVE",
+          "compatibility": "UNKNOWN",
+          "reference_manifest_sha256": "8498051b2f8c6177c3d3c9150bc045ffe6913bba0fa13e242b8d1367c28a42df",
+          "compatibility_evidence_ref": null,
+          "compatibility_evidence_sha256": null
+        }
+      ]
     }
   ]
 }

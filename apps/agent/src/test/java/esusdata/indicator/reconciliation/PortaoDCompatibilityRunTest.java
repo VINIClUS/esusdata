@@ -519,7 +519,10 @@ class PortaoDCompatibilityRunTest {
 
     // ---- the gate check
 
-    /** The real policy with one GATE declaration for the C1 reference of 2026Q1, over the dossier just written. */
+    /**
+     * The real policy, its sets emptied, with one GATE declaration for the C1 reference of 2026Q1, over the
+     * dossier just written.
+     */
     private void declareGate(String compatibility, String fingerprintOverride) throws IOException {
         Path dossierFile = dossiers().resolve(C1_REFERENCE + "-" + C1.packId() + ".json");
         if (fingerprintOverride != null) {
@@ -531,8 +534,7 @@ class PortaoDCompatibilityRunTest {
         }
         String manifestSha = SummaryWriter.sha256(Files.readAllBytes(manifests().resolve(C1_REFERENCE + ".json")));
         String dossierSha = SummaryWriter.sha256(Files.readAllBytes(dossierFile));
-        tools.jackson.databind.node.ObjectNode policy = (tools.jackson.databind.node.ObjectNode)
-                JSON.readTree(Files.readString(Path.of("..", "..").resolve(GateCheck.POLICY_FILE)));
+        tools.jackson.databind.node.ObjectNode policy = emptiedPolicy();
         tools.jackson.databind.node.ObjectNode declaration = JSON.createObjectNode();
         declaration.put("reference_id", C1_REFERENCE);
         declaration.put("quadrimestre", "2026Q1");
@@ -555,6 +557,18 @@ class PortaoDCompatibilityRunTest {
                 Path.of("..", "..").resolve(RELEASE_GATES),
                 Files.createDirectories(repo().resolve(RELEASE_GATES).getParent())
                         .resolve("release-gates.json"));
+    }
+
+    /**
+     * The real policy with no declaration: the declarations of the repository cite files this tree
+     * does not have, so a test tree holds its own ones only.
+     */
+    private static tools.jackson.databind.node.ObjectNode emptiedPolicy() throws IOException {
+        tools.jackson.databind.node.ObjectNode policy = (tools.jackson.databind.node.ObjectNode)
+                JSON.readTree(Files.readString(Path.of("..", "..").resolve(GateCheck.POLICY_FILE)));
+        policy.path("reference_sets")
+                .forEach(set -> ((tools.jackson.databind.node.ArrayNode) set.path("references")).removeAll());
+        return policy;
     }
 
     private static GateCheck.Repository git(boolean clean, String head) {
@@ -717,7 +731,7 @@ class PortaoDCompatibilityRunTest {
     @Test
     void anEmptyGateSetIsReportedAsEmptyIsPendingAndIsNotAFailure() throws IOException {
         Files.createDirectories(repo().resolve(GateCheck.POLICY_FILE).getParent());
-        Files.copy(Path.of("..", "..").resolve(GateCheck.POLICY_FILE), repo().resolve(GateCheck.POLICY_FILE));
+        Files.writeString(repo().resolve(GateCheck.POLICY_FILE), JSON.writeValueAsString(emptiedPolicy()));
         Files.copy(Path.of("..", "..").resolve(RELEASE_GATES), repo().resolve(RELEASE_GATES));
 
         GateCheck.Summary summary = check(git(true, committedPolicy()));

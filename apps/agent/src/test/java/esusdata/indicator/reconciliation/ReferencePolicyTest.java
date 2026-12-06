@@ -243,15 +243,16 @@ class ReferencePolicyTest {
         }
     }
 
-    // ---- the seeded contract
+    // ---- the committed contract
 
     /**
-     * The seed of the policy: one set per compiled rule, each empty. It holds no reference until the
-     * evidence campaign pre-registers them (spec §16.2, plan Task 9): that change replaces this test
-     * with the fixture-based ones below, and nothing before it may promote a declaration to GATE.
+     * The policy the evidence campaign pre-registered (spec §16.2, plan Task 9): one set per compiled
+     * rule, with its {@code @2} check and {@code ALL_REQUIRED}. Which references each set declares, and
+     * which are GATE, follows from the committed manifests and dossiers ({@code
+     * ReferencePolicyConsistencyTest}); this test pins only the shape.
      */
     @Test
-    void loadsEmptyDiagnosticSetsForEveryCompiledRule() throws Exception {
+    void theCommittedPolicyHasOneAllRequiredSetPerCompiledRuleWithItsCheck() throws Exception {
         ReferencePolicy policy = ReferencePolicy.load(POLICY, PACKS);
 
         assertThat(policy.referenceSets())
@@ -260,13 +261,13 @@ class ReferencePolicyTest {
                         PACKS.stream().map(PackDescriptor::ruleVersion).toList());
         for (PackDescriptor descriptor : PACKS) {
             ReferenceSet set = policy.referenceSet(descriptor.id(), descriptor.ruleVersion());
-            assertThat(set.references()).as("%s references", descriptor.id()).isEmpty();
             assertThat(set.check())
                     .as("%s check", descriptor.id())
                     .isEqualTo(ReferencePolicy.checkFor(descriptor.id()));
             assertThat(set.selectionPolicy()).isEqualTo(SelectionPolicy.ALL_REQUIRED);
-            assertThat(ReferenceSelector.diagnostics(set)).isEmpty();
-            assertThat(ReferenceSelector.requiredGateReferences(set)).isEmpty();
+            assertThat(set.references())
+                    .as("%s references", descriptor.id())
+                    .allSatisfy(declaration -> assertThat(declaration.status()).isEqualTo(ReferenceStatus.ACTIVE));
         }
     }
 
