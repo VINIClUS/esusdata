@@ -107,7 +107,7 @@ class OverviewApiTest extends ApiFixtureSupport {
                         + "\",\"count\":900,\"indicatorPacks\":" + allPacks + "}")
                 .doesNotContain("\"referencePeriod\":\"" + current + "\",\"count\":5,")
                 .contains("\"code\":\"PENDING_PERIODS\",\"severity\":\"INFO\",\"subject\":null,\"referencePeriod\":\""
-                        + "2024-10\",\"sourceId\":\"" + sourceId + "\"")
+                        + current.minusMonths(24) + "\",\"sourceId\":\"" + sourceId + "\"")
                 .contains("{\"code\":\"PEC_COVERAGE\",\"sourceId\":\"" + sourceId + "\",\"status\":\"OK\"");
     }
 

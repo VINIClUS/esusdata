@@ -1,5 +1,6 @@
 // Interface tests without a backend (ADR 0025). Each mode is built to its own directory and served
 // on its own port with --strictPort, so a run never reuses `dist/` or a developer's dev server.
+// --bypass-lock: Vite 8.4 refuses a second build/preview of the same project, and both run at once.
 import { defineConfig } from '@playwright/test'
 import type { ConsoleOptions } from './tests/support/test.ts'
 
@@ -9,7 +10,7 @@ const API_PORT = 4312
 function server(port: number, outDir: string, useMocks: boolean) {
   const url = `http://127.0.0.1:${port}`
   return {
-    command: `npx vite build --outDir ${outDir} --emptyOutDir --logLevel error && npx vite preview --outDir ${outDir} --host 127.0.0.1 --port ${port} --strictPort`,
+    command: `npx vite build --outDir ${outDir} --emptyOutDir --logLevel error --bypass-lock && npx vite preview --outDir ${outDir} --bypass-lock --host 127.0.0.1 --port ${port} --strictPort`,
     url,
     env: { VITE_USE_MOCKS: String(useMocks) },
     reuseExistingServer: false,
