@@ -65,4 +65,4 @@ Windows é gerado pelo workflow `package`. Detalhes em ADR 0014.
 
 Release: atualize `<version>` em `apps/agent/pom.xml`, faça o merge em `main` e publique a tag
 `vX.Y.Z`. O workflow `package` cria um draft de GitHub Release para revisão. Uma release
-publicada é implantada automaticamente pelo `infra-ansible` (ADR 0022).
+publicada é implantada automaticamente pelo repositório privado `esusdata-infra` (ADR 0022).
